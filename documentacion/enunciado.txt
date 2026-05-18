@@ -1,0 +1,12 @@
+Proyecto final Programacion I
+
+El sistema permite:
+- registrar clientes
+- registrar entrenadores
+- agregar rutinas
+- asignar rutinas
+- registrar membresias
+- ver historial
+- manejar excepciones
+
+El proyecto fue realizado usando programacion orientada a objetos.

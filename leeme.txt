@@ -1,0 +1,16 @@
+Proyecto final de Programacion I
+
+Tema:
+Sistema de gimnasio
+
+Para ejecutar:
+python main.py
+
+El proyecto tiene:
+- clases
+- herencia
+- polimorfismo
+- encapsulamiento
+- composicion
+- interfaz
+- excepciones personalizadas

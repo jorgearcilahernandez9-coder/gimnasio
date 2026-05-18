@@ -1,0 +1,7 @@
+Informe corto del proyecto
+
+En este proyecto se realizo un sistema sencillo para un gimnasio.
+Se aplicaron temas vistos en clase como herencia, abstraccion,
+encapsulamiento y polimorfismo.
+
+Tambien se usaron listas, excepciones y metodos personalizados.
